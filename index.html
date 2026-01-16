@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jysan Studio - Brand & Social</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-dark">
+    <div class="container">
+      <a class="navbar-brand logo" href="#">Jysan <span>Studio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3"><a class="btn btn-outline-light" href="admin.html">Orders</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+<header class="hero d-flex align-items-center justify-content-center text-center">
+  <div class="hero-inner">
+    <!-- PNG Logo instead of SVG -->
+    <div class="logo-wrap">
+      <img src="assets/logo.png" alt="Jysan Studio Logo" class="logo-img">
+    </div>
+
+    <p class="hero-desc">Premium branding, social content and short-form video for cafes, gyms, creators and local businesses.</p>
+    <button id="exploreBtn" class="btn btn-hero btn-primary">Explore <span class="arrow">↓</span></button>
+  </div>
+  <canvas id="particleCanvas" class="hero-vfx" aria-hidden="true"></canvas>
+</header>
+
+  <!-- CONTENT -->
+  <main>
+    <section id="services" class="section services-section container">
+      <h2 class="section-title">Services</h2>
+      <p class="section-sub">Click a card to view portfolio & pricing.</p>
+      <div class="row g-4 mt-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card animate-item" data-service="logo">
+            <div class="service-icon">🔷</div>
+            <h3>Logo & Branding</h3>
+            <p class="muted">Logo concepts, brand kit & source files.</p>
+            <a class="stretched-link" href="service.html?service=logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card animate-item" data-service="social">
+            <div class="service-icon">📱</div>
+            <h3>Social Media Packs</h3>
+            <p class="muted">Instagram posts and templates.</p>
+            <a class="stretched-link" href="service.html?service=social"></a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card animate-item" data-service="reels">
+            <div class="service-icon">🎬</div>
+            <h3>Reels & Short Video</h3>
+            <p class="muted">15–30s edits, captions & thumbnails.</p>
+            <a class="stretched-link" href="service.html?service=reels"></a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card animate-item" data-service="sketch">
+            <div class="service-icon">✏️</div>
+            <h3>Sketches & Concepts</h3>
+            <p class="muted">Hand-drawn mockups & ideation.</p>
+            <a class="stretched-link" href="service.html?service=sketch"></a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card animate-item" data-service="poster">
+            <div class="service-icon">🖼️</div>
+            <h3>Posters & Flyers</h3>
+            <p class="muted">Event posters & promotional design.</p>
+            <a class="stretched-link" href="service.html?service=poster"></a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card animate-item" data-service="card">
+            <div class="service-icon">💳</div>
+            <h3>Visiting Cards</h3>
+            <p class="muted">Print-ready visiting card designs.</p>
+            <a class="stretched-link" href="service.html?service=card"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing-section container">
+      <h2 class="section-title">Pricing</h2>
+      <p class="section-sub">Starter prices. Custom quotes on request.</p>
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="price-card animate-item">
+            <h4>Starter</h4>
+            <div class="price">₹1,999</div>
+            <p class="muted">Logo + 5 posts + 1 reel</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="price-card animate-item">
+            <h4>Grow</h4>
+            <div class="price">₹4,999</div>
+            <p class="muted">Brand kit + 12 posts + 4 reels</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="price-card animate-item">
+            <h4>Monthly</h4>
+            <div class="price">₹9,999 / mo</div>
+            <p class="muted">Full social management (posts + reels)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section container">
+      <h2 class="section-title">Contact & Order</h2>
+      <p class="section-sub">Send a brief — orders are sent to your Formspree email.</p>
+      <div class="row mt-4">
+        <div class="col-md-7">
+          <form id="orderForm" class="card p-4">
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input class="form-control" id="o_name" name="name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email / Phone</label>
+              <input class="form-control" id="o_contact" name="contact" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Service</label>
+              <select class="form-select" id="o_service" name="service">
+                <option value="logo">Logo & Branding</option>
+                <option value="social">Social Media Packs</option>
+                <option value="reels">Reels & Video</option>
+                <option value="sketch">Sketches</option>
+                <option value="poster">Posters</option>
+                <option value="card">Visiting Cards</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Brief / Message</label>
+              <textarea id="o_message" name="message" class="form-control" rows="4"></textarea>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-primary" type="submit">Place Order</button>
+              <button class="btn btn-outline-light" type="button" id="o_clear">Clear</button>
+            </div>
+            <div id="orderStatus" class="mt-3 text-success" style="display:none">Order sent. Check your email (Formspree).</div>
+          </form>
+        </div>
+
+        <div class="col-md-5">
+          <div class="card p-4">
+            <h5>Contact Info</h5>
+            <p class="muted mb-0">WhatsApp: +91 86000 81776</p>
+            <p class="muted">Email: jysan.studio@example.com</p>
+            <hr>
+            <p class="muted">Founder - Pratik Papanwar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer text-center text-muted py-4">
+    <div class="container">©Jysan_Studio — Built with focus · Follow on Instagram</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

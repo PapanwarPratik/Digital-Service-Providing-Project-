@@ -1,0 +1,95 @@
+:root{
+  --bg-1:#071026;
+  --card-bg: rgba(255,255,255,0.02);
+  --muted: rgba(255,255,255,0.75);
+  --accent1:#7c3aed;
+  --accent2:#d6a243;
+  --gold:#d6a243;
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial;color:#eef2ff;
+  background-color:var(--bg-1);
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(255,255,255,0.02) 0, transparent 15%),
+    radial-gradient(circle at 80% 80%, rgba(255,255,255,0.01) 0, transparent 18%),
+    linear-gradient(180deg, rgba(6,8,15,1) 0%, rgba(3,4,8,1) 100%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.nav-dark{background:transparent;padding-top:8px;padding-bottom:8px}
+.navbar-brand.logo{font-weight:700;font-size:20px}
+.navbar-brand.logo span{color:var(--gold)}
+.navbar .btn-outline-light{border-color:rgba(255,255,255,0.08)}
+
+.logo-wrap {
+  max-width: 420px;
+  margin: 0 auto 20px auto;
+}
+
+.logo-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero{position:relative;height:88vh;padding:40px 20px;display:flex;align-items:center;justify-content:center}
+.hero-inner{max-width:920px;margin:0 auto;color:#fff;padding:40px;text-align:center}
+.logo-wrap{display:flex;justify-content:center;margin-bottom:18px}
+#jysan-logo{max-width:520px;width:90%}
+.brand-sub{font-size:22px;opacity:0.95;margin-bottom:12px}
+.hero-desc{font-size:18px;color:var(--muted);max-width:760px;margin:18px auto}
+.btn-hero{margin-top:18px;padding:12px 24px;border-radius:999px;font-weight:700}
+.btn-primary{background:linear-gradient(90deg,var(--accent1),var(--gold));border:0}
+.btn-primary:hover{filter:brightness(1.03)}
+.btn-hero .arrow{display:inline-block;margin-left:8px;transform:translateY(0);transition:transform .25s}
+.btn-hero:hover .arrow{transform:translateY(6px)}
+
+/* Canvas vfx */
+.hero-vfx {
+  position: fixed;        /* stays fixed to the screen */
+  top: 0;
+  left: 0;
+  width: 100vw;           /* full viewport width */
+  height: 100vh;          /* full viewport height */
+  z-index: -1;            /* behind all content */
+  pointer-events: none;   /* so clicks pass through */
+  opacity: 5;          /* adjust transparency */
+}
+
+/* Sections */
+.section{padding:80px 0}
+.section-title{font-size:28px;margin-bottom:6px}
+.section-sub{color:var(--muted);margin-bottom:18px}
+
+/* Cards */
+.service-card, .price-card{background:var(--card-bg);border-radius:16px;padding:28px;color:#fff;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.03);transition:transform .35s, box-shadow .35s}
+.service-card:hover, .price-card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(2,6,23,0.6)}
+.service-icon{font-size:28px;background:linear-gradient(90deg,var(--accent1),var(--gold));width:58px;height:58px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.muted{color:var(--muted)}
+.price{font-weight:800;font-size:22px}
+
+/* contact & form */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));}
+.form-control, .form-select{background:rgba(255,255,255,0.02);border:1px solid rgba(125, 0, 255, 0.8);color:white}
+
+/* spacing */
+.section + .section{padding-top:60px}
+
+/* animations */
+.animate-item{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s cubic-bezier(.22,.9,.32,1)}
+.animate-item.in-view{opacity:1;transform:translateY(0)}
+.animate-item{transition-delay:var(--delay,0s)}
+
+/* responsive */
+@media (max-width:768px){
+  #jysan-logo{max-width:380px}
+  .hero-inner{padding-top:40px}
+  .service-icon{width:48px;height:48px}
+}
+
+/* footer */
+.footer{background:transparent}

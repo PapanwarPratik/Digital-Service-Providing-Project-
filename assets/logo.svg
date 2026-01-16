@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg id="jysan-logo-file" viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jysan Studio logo">
+  <defs>
+    <linearGradient id="lg1" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b2540"/>
+      <stop offset="1" stop-color="#07263a"/>
+    </linearGradient>
+    <linearGradient id="lg2" x1="0" x2="1">
+      <stop offset="0" stop-color="#f6c85a"/>
+      <stop offset="0.6" stop-color="#d89b2a"/>
+      <stop offset="1" stop-color="#b37516"/>
+    </linearGradient>
+    <filter id="ds" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <g transform="translate(30,20)" filter="url(#ds)">
+    <path d="M60 10 C100 10,110 70,60 90 C30 105,10 130,10 150 L40 150 C40 120,70 110,90 98 C140 80,160 40,120 20 Z"
+          fill="url(#lg1)" stroke="url(#lg2)" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="70" cy="-6" r="10" fill="url(#lg2)" opacity="0.95"/>
+  </g>
+  <g transform="translate(220,48)">
+    <text x="0" y="30" font-family="Poppins, sans-serif" font-weight="700" font-size="54" fill="#dbe9ff" letter-spacing="2">JYSAN</text>
+    <text x="0" y="75" font-family="Poppins, sans-serif" font-weight="600" font-size="26" fill="#d6a243" letter-spacing="6">STUDIO</text>
+  </g>
+</svg>
